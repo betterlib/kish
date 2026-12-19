@@ -17,9 +17,9 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/otnc/kish.git"
+    "url": "https://github.com/betterlib/kish.git"
   },
-  "homepage": "https://github.com/otnc/kish#readme",
+  "homepage": "https://github.com/betterlib/kish#readme",
   "author": "otoneko.",
   "license": "MIT",
   "dependencies": {},

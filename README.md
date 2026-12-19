@@ -77,13 +77,13 @@ const imageUrl = chart.getUrl(true); // First param controls http vs. https
 
 ## QR Code
 
-![QR Code](https://image-charts.com/chart?cht=qr&chs=100x100&chl=https://github.com/otnc/kish&chld=L|0)
+![QR Code](https://image-charts.com/chart?cht=qr&chs=100x100&chl=https://github.com/betterlib/kish&chld=L|0)
 
 ```js
 const Kish = require('kish');
 
 const qr = new Kish('qr');
-qr.setLabel('https://github.com/otnc/kish');
+qr.setLabel('https://github.com/betterlib/kish');
 qr.setWidth(100);
 qr.setHeight(100);
 
